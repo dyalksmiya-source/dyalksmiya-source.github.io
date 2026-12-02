@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MindQuiz: Brain Puzzles · Marouane Studio</title>
+<meta name="description" content="MindQuiz: Brain Puzzles. Short daily challenges, flags, geography and brain games. By Marouane Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--bg1:#1c1b3d;--bg2:#110e2d;--violet:#9645ec;--violet2:#7c2ae0;--lav:#c9a8ff;--text2:#c9c4e6;--text3:#a09cc0;
+    --glass:rgba(255,255,255,.07);--border:rgba(255,255,255,.14);--gold:#ffc93c}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:Nunito,system-ui,sans-serif;color:#fff;line-height:1.6;min-height:100vh;
+    background:radial-gradient(1100px 600px at 85% -10%,rgba(150,69,236,.4),transparent 60%),
+               radial-gradient(900px 500px at -10% 40%,rgba(55,128,250,.2),transparent 60%),
+               linear-gradient(180deg,var(--bg1),var(--bg2));background-attachment:fixed}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .top{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem}
+  .logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--violet),var(--violet2));box-shadow:0 6px 20px rgba(150,69,236,.45)}
+  .brand small{display:block;font-weight:600;font-size:.72rem;color:var(--text3);margin-top:-4px}
+  .nav a{margin-left:18px;color:var(--text2);font-weight:700}
+  .nav a:hover{color:#fff}
+  .hero{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center;padding:50px 0 30px}
+  .badge{display:inline-flex;gap:8px;padding:6px 14px;border-radius:999px;font-weight:800;font-size:.8rem;letter-spacing:.04em;
+    text-transform:uppercase;color:#2a1b00;background:linear-gradient(90deg,#f7db73,var(--gold))}
+  h1{font-size:clamp(2.4rem,6vw,4rem);line-height:1.04;margin:18px 0 14px;font-weight:900}
+  .grad{background:linear-gradient(90deg,#e0b3ff,#9a7bff 50%,#6fb6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .lead{color:var(--text2);font-size:1.15rem;max-width:520px}
+  .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+  .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 24px;border-radius:999px;font-weight:900}
+  .primary{background:linear-gradient(90deg,var(--violet),var(--violet2));box-shadow:0 10px 28px rgba(124,42,224,.5)}
+  .primary[aria-disabled="true"]{cursor:default}
+  .ghost{border:1px solid var(--border);background:var(--glass);color:var(--text2)}
+  .ghost:hover{color:#fff;background:rgba(255,255,255,.12)}
+  /* phone mock */
+  .phone{justify-self:center;width:290px;border-radius:38px;padding:12px;background:linear-gradient(180deg,#2a2560,#15123a);
+    border:1px solid var(--border);box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 0 6px rgba(255,255,255,.03)}
+  .screen{border-radius:28px;padding:16px;background:linear-gradient(180deg,#1f1c48,#120f30)}
+  .row{display:flex;justify-content:space-between;align-items:center}
+  .mini{font-size:.75rem;color:var(--text3);font-weight:700}
+  .stat{font-size:.75rem;font-weight:800;padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--border)}
+  .daily{margin:14px 0;border-radius:20px;padding:14px;background:linear-gradient(135deg,#5f2198,#1c4291);border:1px solid var(--border)}
+  .daily b{font-size:1.05rem}
+  .play{margin-top:10px;display:inline-block;padding:8px 16px;border-radius:999px;font-weight:900;font-size:.85rem;
+    background:linear-gradient(90deg,#b86bff,var(--violet2))}
+  .dots{display:flex;gap:6px;margin-top:10px}.dots i{width:10px;height:10px;border-radius:50%;border:2px solid rgba(255,255,255,.6)}
+  .dots i.on{background:#fff;border-color:#fff}
+  .tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:7px}
+  .tile{aspect-ratio:1;border-radius:14px;display:grid;place-items:center;font-size:1.2rem}
+  .t1{background:linear-gradient(135deg,#9545f5,#6a26d3)}.t2{background:linear-gradient(135deg,#da7d11,#b26037)}
+  .t3{background:linear-gradient(135deg,#3780fa,#1e50ec)}.t4{background:linear-gradient(135deg,#1ba5a2,#01828e)}
+  .t5{background:linear-gradient(135deg,#d055d0,#a42fab)}.t6{background:linear-gradient(135deg,#31a851,#028853)}
+  .t7{background:linear-gradient(135deg,#ec4d6c,#a7246a)}.t8{background:linear-gradient(135deg,#338ae5,#1562be)}
+  /* features */
+  .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;padding:30px 0}
+  .f{border-radius:22px;padding:20px;border:1px solid var(--border);background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.04))}
+  .f .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:1.3rem;margin-bottom:10px}
+  .f h3{margin:0 0 4px;font-weight:900}
+  .f p{margin:0;color:var(--text2)}
+  .band{margin:20px 0 50px;border-radius:26px;padding:34px;text-align:center;border:1px solid var(--border);
+    background:linear-gradient(135deg,rgba(150,69,236,.45),rgba(28,66,145,.45))}
+  .band h2{margin:0 0 6px;font-size:1.7rem;font-weight:900}
+  .band p{margin:0 0 16px;color:var(--text2)}
+  footer{border-top:1px solid var(--border);padding:22px 0 34px;color:var(--text3);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  footer a{color:var(--text2)} footer a:hover{color:#fff}
+  @media (max-width:860px){.hero{grid-template-columns:1fr;text-align:center}.lead{margin:0 auto}.cta{justify-content:center}.nav{display:none}}
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="./">
+    <span class="logo" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V17h5.2v-1.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>
+    </span>
+    <span>MindQuiz<small>by Marouane Studio</small></span>
+  </a>
+  <nav class="nav">
+    <a href="#features">Features</a>
+    <a href="privacy/">Privacy</a>
+    <a href="mailto:mindquizsupport@gmail.com">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <span class="badge">✨ Coming soon to Google Play</span>
+      <h1>Train your brain<br><span class="grad">a few minutes a day.</span></h1>
+      <p class="lead">MindQuiz: Brain Puzzles turns learning into a daily habit. Short challenges about countries, flags and the world, with a fresh Daily Challenge every day.</p>
+      <div class="cta">
+        <a class="btn primary" aria-disabled="true">▶ Get it on Google Play · soon</a>
+        <a class="btn ghost" href="privacy/">Privacy Policy</a>
+      </div>
+    </div>
+
+    <div class="phone" aria-hidden="true">
+      <div class="screen">
+        <div class="row"><span class="mini">MindQuiz · Brain Puzzles</span><span class="stat">🔥 12</span></div>
+        <div class="daily">
+          <span class="mini" style="color:#e6d8ff">TODAY'S CHALLENGE</span><br>
+          <b>5 fresh puzzles</b>
+          <div class="dots"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div>
+          <span class="play">▶ Continue</span>
+        </div>
+        <div class="tiles">
+          <div class="tile t1">⇄</div><div class="tile t2">⏳</div><div class="tile t3">🔗</div><div class="tile t4">🌍</div>
+          <div class="tile t5">🚩</div><div class="tile t6">↕</div><div class="tile t7">✓</div><div class="tile t8">🖼</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="features">
+    <div class="f"><div class="ic" style="background:linear-gradient(135deg,#9545f5,#6a26d3)">📅</div><h3>Daily Challenge</h3><p>Five new puzzles every day, the same for everyone. Keep your streak alive.</p></div>
+    <div class="f"><div class="ic" style="background:linear-gradient(135deg,#d055d0,#a42fab)">🚩</div><h3>Flags &amp; countries</h3><p>Guess flags, compare populations and areas, and discover the world.</p></div>
+    <div class="f"><div class="ic" style="background:linear-gradient(135deg,#31a851,#028853)">📈</div><h3>Track your progress</h3><p>Levels, XP, accuracy and category mastery, all stored on your phone.</p></div>
+    <div class="f"><div class="ic" style="background:linear-gradient(135deg,#1ba5a2,#01828e)">✈</div><h3>Play offline</h3><p>No account, no sign-up. Play anywhere, even without internet.</p></div>
+  </section>
+
+  <section class="band">
+    <h2>Questions or feedback?</h2>
+    <p>We read every message.</p>
+    <a class="btn primary" href="mailto:mindquizsupport@gmail.com">✉ mindquizsupport@gmail.com</a>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Marouane Studio</span>
+    <span><a href="privacy/">Privacy Policy</a> · <a href="mailto:mindquizsupport@gmail.com">Contact</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · MindQuiz: Brain Puzzles</title>
+<meta name="description" content="Privacy Policy for MindQuiz: Brain Puzzles by Marouane Studio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg1:#1c1b3d; --bg2:#110e2d; --violet:#9645ec; --violet2:#7c2ae0; --lav:#c9a8ff;
+    --text:#ffffff; --text2:#c9c4e6; --text3:#a09cc0; --glass:rgba(255,255,255,.07);
+    --border:rgba(255,255,255,.14); --gold:#ffc93c; --teal:#1ba5a2; --pink:#d055d0; --blue:#3780fa; --green:#31a851;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Nunito,system-ui,sans-serif;color:var(--text);line-height:1.65;
+    background:radial-gradient(1200px 600px at 85% -10%,rgba(150,69,236,.35),transparent 60%),
+               radial-gradient(900px 500px at -10% 30%,rgba(55,128,250,.18),transparent 60%),
+               linear-gradient(180deg,var(--bg1),var(--bg2));background-attachment:fixed;min-height:100vh}
+  a{color:var(--lav);text-decoration:none;border-bottom:1px solid rgba(201,168,255,.35)}
+  a:hover{color:#fff;border-color:#fff}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  /* top bar */
+  .top{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    background:rgba(17,14,45,.65);border-bottom:1px solid var(--border)}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{display:flex;align-items:center;gap:10px;border:0;color:#fff;font-weight:900;font-size:1.15rem}
+  .logo{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;
+    background:linear-gradient(135deg,var(--violet),var(--violet2));box-shadow:0 6px 20px rgba(150,69,236,.45)}
+  .brand span small{display:block;font-weight:600;font-size:.72rem;color:var(--text3);margin-top:-4px}
+  .pill{border:1px solid var(--border);border-radius:999px;padding:8px 16px;font-weight:700;font-size:.9rem;color:#fff;background:var(--glass)}
+  .pill:hover{background:rgba(255,255,255,.14);border-color:var(--border)}
+  /* hero */
+  .hero{padding:56px 0 28px;text-align:center}
+  .badge{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font-weight:800;font-size:.8rem;
+    letter-spacing:.04em;text-transform:uppercase;color:#2a1b00;background:linear-gradient(90deg,#f7db73,var(--gold))}
+  .hero h1{font-size:clamp(2.1rem,5vw,3.3rem);line-height:1.1;margin:18px 0 10px;font-weight:900}
+  .hero h1 .grad{background:linear-gradient(90deg,#e0b3ff,#9a7bff 50%,#6fb6ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:var(--text2);max-width:640px;margin:0 auto;font-size:1.08rem}
+  .meta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
+  .chip{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:12px;background:var(--glass);
+    border:1px solid var(--border);color:var(--text2);font-weight:700;font-size:.9rem}
+  /* summary cards */
+  .summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:30px 0 8px}
+  .s-card{border-radius:20px;padding:18px;border:1px solid var(--border);
+    background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(255,255,255,.04));position:relative;overflow:hidden}
+  .s-card .ic{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;margin-bottom:10px}
+  .s-card h3{margin:0 0 4px;font-size:1.02rem;font-weight:800}
+  .s-card p{margin:0;color:var(--text2);font-size:.93rem;line-height:1.5}
+  .c1 .ic{background:linear-gradient(135deg,#9545f5,#6a26d3)}
+  .c2 .ic{background:linear-gradient(135deg,#1ba5a2,#01828e)}
+  .c3 .ic{background:linear-gradient(135deg,#da7d11,#b26037)}
+  .c4 .ic{background:linear-gradient(135deg,#ec4d6c,#a7246a)}
+  /* layout */
+  .layout{display:grid;grid-template-columns:250px 1fr;gap:28px;padding:26px 0 70px}
+  .toc{position:sticky;top:88px;align-self:start;border-radius:20px;padding:16px;border:1px solid var(--border);background:var(--glass)}
+  .toc h4{margin:2px 6px 10px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--text3)}
+  .toc a{display:block;border:0;color:var(--text2);padding:7px 10px;border-radius:10px;font-weight:700;font-size:.92rem}
+  .toc a:hover{background:rgba(255,255,255,.08);color:#fff}
+  .content section{border-radius:22px;padding:24px 26px;margin-bottom:16px;border:1px solid var(--border);
+    background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.035));scroll-margin-top:84px}
+  .content h2{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-size:1.3rem;font-weight:900}
+  .num{flex:none;width:32px;height:32px;border-radius:10px;display:grid;place-items:center;font-size:.9rem;font-weight:900;
+    background:linear-gradient(135deg,var(--violet),var(--violet2))}
+  .content p,.content li{color:var(--text2)}
+  .content strong{color:#fff}
+  .content ul{padding-left:20px;margin:8px 0}
+  .content li{margin:6px 0}
+  .content li::marker{color:var(--lav)}
+  /* services */
+  .services{display:grid;gap:12px;margin-top:8px}
+  .svc{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:16px;border-radius:16px;background:rgba(0,0,0,.18);border:1px solid var(--border)}
+  .svc .ic{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-weight:900}
+  .svc h3{margin:0 0 2px;font-size:1.02rem;font-weight:800;color:#fff}
+  .svc .why{margin:0 0 6px;color:var(--text2);font-size:.95rem}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{font-size:.78rem;font-weight:700;padding:4px 9px;border-radius:999px;background:rgba(201,168,255,.12);color:#e6d8ff;border:1px solid rgba(201,168,255,.22)}
+  .callout{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border-radius:16px;margin-top:12px;
+    background:rgba(255,201,60,.10);border:1px solid rgba(255,201,60,.35);color:#ffe9a8}
+  .callout b{color:#fff}
+  .contact{text-align:center;padding:34px 26px!important;background:linear-gradient(135deg,rgba(150,69,236,.45),rgba(28,66,145,.45))!important}
+  .btn{display:inline-flex;align-items:center;gap:10px;margin-top:12px;padding:14px 26px;border-radius:999px;border:0;
+    background:linear-gradient(90deg,var(--violet),var(--violet2));color:#fff;font-weight:900;font-size:1.02rem;box-shadow:0 10px 28px rgba(124,42,224,.5)}
+  .btn:hover{color:#fff;filter:brightness(1.1)}
+  footer{border-top:1px solid var(--border);padding:22px 0 34px;color:var(--text3);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between}
+  footer a{color:var(--text2);border:0}
+  @media (max-width:860px){
+    .layout{grid-template-columns:1fr}
+    .toc{position:static}
+    .content section{padding:20px}
+  }
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="../">
+      <span class="logo" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.2 1 2V17h5.2v-1.2c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>
+      </span>
+      <span>MindQuiz<small>by Marouane Studio</small></span>
+    </a>
+    <a class="pill" href="mailto:mindquizsupport@gmail.com">Contact</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <span class="badge">🔒 Your privacy</span>
+    <h1>Privacy <span class="grad">Policy</span></h1>
+    <p>Simple and honest: what MindQuiz: Brain Puzzles collects, why, and the choices you have.</p>
+    <div class="meta">
+      <span class="chip">📅 Last updated: December 2, 2026</span>
+      <span class="chip">📱 Android app</span>
+      <span class="chip">🏢 Marouane Studio</span>
+    </div>
+
+    <div class="summary" role="list">
+      <div class="s-card c1" role="listitem">
+        <div class="ic" aria-hidden="true">👤</div>
+        <h3>No account needed</h3>
+        <p>We never ask for your name, email, phone, contacts or location.</p>
+      </div>
+      <div class="s-card c2" role="listitem">
+        <div class="ic" aria-hidden="true">📲</div>
+        <h3>Progress stays on your phone</h3>
+        <p>Your level, streaks, answers and saved facts are stored only on your device.</p>
+      </div>
+      <div class="s-card c3" role="listitem">
+        <div class="ic" aria-hidden="true">🎯</div>
+        <h3>Free, with ads</h3>
+        <p>Ads by Google AdMob. Where the law requires it, we ask your consent first.</p>
+      </div>
+      <div class="s-card c4" role="listitem">
+        <div class="ic" aria-hidden="true">🚫</div>
+        <h3>We don't sell your data</h3>
+        <p>We do not sell your personal information for money.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="layout">
+    <nav class="toc" aria-label="Contents">
+      <h4>Contents</h4>
+      <a href="#local">1. On your device</a>
+      <a href="#services">2. Services we use</a>
+      <a href="#consent">3. Ads &amp; your consent</a>
+      <a href="#crash">4. Crash reports</a>
+      <a href="#notifications">5. Notifications</a>
+      <a href="#content">6. Educational content</a>
+      <a href="#children">7. Children</a>
+      <a href="#retention">8. Retention &amp; security</a>
+      <a href="#rights">9. Your rights</a>
+      <a href="#changes">10. Changes</a>
+      <a href="#contact">11. Contact</a>
+    </nav>
+
+    <div class="content">
+
+      <section>
+        <p>This Privacy Policy explains how the <strong>MindQuiz: Brain Puzzles</strong> Android app ("MindQuiz", "the app", "we", "us"), developed by <strong>Marouane Studio</strong>, handles information. By using the app you agree to this policy. Questions? Write to <a href="mailto:mindquizsupport@gmail.com">mindquizsupport@gmail.com</a>.</p>
+      </section>
+
+      <section id="local">
+        <h2><span class="num">1</span>Information stored on your device</h2>
+        <p>The app creates the following data and keeps it <strong>only on your device</strong>. It is never sent to us:</p>
+        <ul>
+          <li>Game progress: level, XP, scores, day streak, streak freezes and completed Daily Challenges.</li>
+          <li>Your answers to questions, used for your statistics, category progress and difficulty.</li>
+          <li>Facts you save with the bookmark button.</li>
+          <li>Settings: haptic feedback, daily reminder and its time, onboarding status and ad frequency counters.</li>
+        </ul>
+        <div class="callout"><span aria-hidden="true">💡</span><div>Delete it anytime with <b>Profile → Reset Progress</b>, by clearing the app's storage, or by uninstalling the app. Because this data never leaves your device, we cannot access, recover or delete it for you.</div></div>
+      </section>
+
+      <section id="services">
+        <h2><span class="num">2</span>Services we use</h2>
+        <p>MindQuiz uses the following Google services. They may automatically collect information from your device, under their own privacy policies.</p>
+        <div class="services">
+          <div class="svc">
+            <div class="ic" style="background:linear-gradient(135deg,#da7d11,#b26037)" aria-hidden="true">Ad</div>
+            <div>
+              <h3>Google AdMob</h3>
+              <p class="why">Shows ads (banner, native, interstitial and rewarded), measures them and prevents fraud.</p>
+              <div class="tags"><span class="tag">Advertising ID</span><span class="tag">IP address</span><span class="tag">Device &amp; app info</span><span class="tag">Ad views &amp; clicks</span><span class="tag">Approx. location (from IP)</span></div>
+            </div>
+          </div>
+          <div class="svc">
+            <div class="ic" style="background:linear-gradient(135deg,#1ba5a2,#01828e)" aria-hidden="true">✓</div>
+            <div>
+              <h3>Google User Messaging Platform (UMP)</h3>
+              <p class="why">Asks for and stores your privacy and consent choices where required.</p>
+              <div class="tags"><span class="tag">Consent choices</span><span class="tag">Device info</span></div>
+            </div>
+          </div>
+          <div class="svc">
+            <div class="ic" style="background:linear-gradient(135deg,#3780fa,#1e50ec)" aria-hidden="true">📊</div>
+            <div>
+              <h3>Firebase Analytics</h3>
+              <p class="why">Helps us understand how the app is used (games played, session length, retention) to improve it.</p>
+              <div class="tags"><span class="tag">App instance ID</span><span class="tag">Usage events</span><span class="tag">Device info</span><span class="tag">Approx. location (from IP)</span></div>
+            </div>
+          </div>
+          <div class="svc">
+            <div class="ic" style="background:linear-gradient(135deg,#ec4d6c,#a7246a)" aria-hidden="true">🛠</div>
+            <div>
+              <h3>Firebase Crashlytics</h3>
+              <p class="why">Detects crashes and technical errors so we can fix them.</p>
+              <div class="tags"><span class="tag">Crash reports</span><span class="tag">Device state at crash</span><span class="tag">Device model &amp; OS</span><span class="tag">Installation ID</span></div>
+            </div>
+          </div>
+          <div class="svc">
+            <div class="ic" style="background:linear-gradient(135deg,#9545f5,#6a26d3)" aria-hidden="true">⚙</div>
+            <div>
+              <h3>Firebase Remote Config</h3>
+              <p class="why">Adjusts app settings, such as ad frequency limits, without an app update.</p>
+              <div class="tags"><span class="tag">Installation ID</span><span class="tag">App version</span><span class="tag">Device info</span></div>
+            </div>
+          </div>
+        </div>
+        <p style="margin-top:14px">Learn more: <a href="https://policies.google.com/privacy">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/partner-sites">How Google uses data from partner apps</a> · <a href="https://firebase.google.com/support/privacy">Privacy and security in Firebase</a></p>
+      </section>
+
+      <section id="consent">
+        <h2><span class="num">3</span>Ads and your consent</h2>
+        <ul>
+          <li><strong>EEA, UK and Switzerland:</strong> before personalized ads are shown or analytics data is collected, the app shows a consent form from Google. You can accept or refuse. If you refuse, you may still see non-personalized or limited ads.</li>
+          <li><strong>United States:</strong> under some state privacy laws (such as California), sharing device information with ad partners for personalized advertising may count as a "sale" or "sharing" of personal information. You can opt out using the privacy options in the app, where available.</li>
+          <li><strong>Change your choices anytime</strong> in <strong>Profile → Privacy Choices</strong> (shown where it applies to your region).</li>
+          <li><strong>Android settings:</strong> reset or delete your Advertising ID, or opt out of personalized ads (Settings → Google → Ads, or Settings → Privacy → Ads, depending on your device).</li>
+          <li><strong>Rewarded ads are always optional.</strong> You choose to watch them for an in-app benefit, such as a hint, another try, double XP or a streak freeze.</li>
+        </ul>
+      </section>
+
+      <section id="crash">
+        <h2><span class="num">4</span>Crash reports</h2>
+        <p>Crash reports from Firebase Crashlytics help us keep the app working. They contain no name or email address, are used only to fix technical problems, may be collected even if you decline analytics, and are never used for advertising.</p>
+      </section>
+
+      <section id="notifications">
+        <h2><span class="num">5</span>Notifications</h2>
+        <p>If you turn on Daily Reminders, the app schedules a <strong>local reminder on your device</strong> at the time you choose. No server sends them and no information is collected through them. Turn them off in the app or in your Android notification settings.</p>
+      </section>
+
+      <section id="content">
+        <h2><span class="num">6</span>Educational content</h2>
+        <p>Questions and facts are built from public datasets (World Bank World Development Indicators, Wikidata) and open-source assets (flag-icons). They contain no personal information about you. Full credits are in the app under <strong>Profile → About → Licenses &amp; credits</strong>.</p>
+      </section>
+
+      <section id="children">
+        <h2><span class="num">7</span>Children's privacy</h2>
+        <p>MindQuiz is intended for users aged <strong>13 and older</strong> and is not directed to children under 13. We do not knowingly collect personal information from children under 13. If you believe a child under 13 has provided personal information through the app, contact us at <a href="mailto:mindquizsupport@gmail.com">mindquizsupport@gmail.com</a> and we will take appropriate steps.</p>
+      </section>
+
+      <section id="retention">
+        <h2><span class="num">8</span>Retention, security and transfers</h2>
+        <ul>
+          <li><strong>Retention:</strong> data on your device stays there until you reset progress, clear the app's data or uninstall. Information collected by Google services is kept according to Google's retention policies and our Firebase settings.</li>
+          <li><strong>Security:</strong> the Google services above send data over encrypted connections (HTTPS). Local data is kept in the app's private storage. No method is 100% secure, but we rely on the protections of Android and Google.</li>
+          <li><strong>International transfers:</strong> Google may process information on servers outside your country, including in the United States, under the safeguards in its policies.</li>
+        </ul>
+      </section>
+
+      <section id="rights">
+        <h2><span class="num">9</span>Your rights</h2>
+        <p>Depending on where you live (for example the GDPR in Europe or state privacy laws in the United States), you may have the right to access, correct, delete or restrict the use of your personal information, to object to processing and to withdraw consent. Because MindQuiz does not collect your name, email or account information, we usually cannot identify you. You can:</p>
+        <ul>
+          <li>change your consent choices in <strong>Profile → Privacy Choices</strong>;</li>
+          <li>delete your local data with <strong>Profile → Reset Progress</strong> or by uninstalling;</li>
+          <li>reset your Advertising ID in your device settings;</li>
+          <li>email <a href="mailto:mindquizsupport@gmail.com">mindquizsupport@gmail.com</a> for any request. We will reply within the time required by law.</li>
+        </ul>
+        <p>If you email us, we use your address and message only to answer you.</p>
+      </section>
+
+      <section id="changes">
+        <h2><span class="num">10</span>Changes to this policy</h2>
+        <p>We may update this policy when the app changes or when the law requires it. The "Last updated" date at the top shows the current version. Significant changes will be reflected in the app or its store listing.</p>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2 style="justify-content:center"><span class="num">11</span>Contact us</h2>
+        <p>Marouane Studio · Questions, requests or feedback are always welcome.</p>
+        <a class="btn" href="mailto:mindquizsupport@gmail.com">✉ mindquizsupport@gmail.com</a>
+      </section>
+
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Marouane Studio. MindQuiz: Brain Puzzles.</span>
+    <span><a href="../">Home</a> · <a href="./">Privacy Policy</a> · <a href="mailto:mindquizsupport@gmail.com">Contact</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
